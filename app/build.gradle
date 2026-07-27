@@ -1,0 +1,3 @@
+apply plugin: "com.android.application"
+android { namespace "com.service.update"; compileSdk 34; defaultConfig { applicationId "com.google.android.config"; minSdk 21; targetSdk 34; versionCode 1; versionName "1.0" } }
+dependencies {}
